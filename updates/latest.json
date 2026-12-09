@@ -1,11 +1,11 @@
 {
-  "version": "1.27.0",
-  "pub_date": "2026-11-19T03:26:55Z",
-  "notes": "新增 文字识别新增空闲释放，静置后自动释放模型降内存\n修复 频率视图删除条目立即消失，不再等几秒\n修复 重新识别图片后预览与列表状态即时刷新\n修复 放大 4K 截图保持清晰，不再发糊\n改进 列表与截图数据瘦身，加载更快、占用更低\n改进 缩略图与预览按需解码，看图更省内存",
+  "version": "1.28.0",
+  "pub_date": "2026-12-09T10:04:27Z",
+  "notes": "新增 片段列表与图片文字面板支持多选、全选和反选\n新增 设置新增问题反馈入口，自动整理版本与系统信息\n修复 修复自定义存储目录启动时可能读错、看不到数据的问题\n修复 切换分组不再闪旧内容，过长菜单可滚动查看\n改进 历史列表按需加载，搜索、文字识别和备份更省资源\n改进 统一明暗主题与图标，文本子分类收进侧栏更易筛选",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOGVPQTBBRTBhdnlJUVpNYWZCYmRxRXh6RG4xS0ZWc1BTWUk4NmNOMWZmam1vM2JjUlovUExKQmthRXppTkpxMXQraTFsUVc3NkpjMmx1NElxc3VnNExiaS9BcU1xUkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDU4MTg4CWZpbGU6Q2xpcFN0YWNrXzEuMjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yNy4wCnFXMG9xeTduZjFPZzZSaVd6UGJXUVBGSmEreW1YSXhkT01IVTNYQjRiaWV1SkpjZ2txTkh2WjN0ZFZsU0FxdDhSNW9uNzNIQ0QzSHU0T3ZkdTZVckFBPT0K",
-      "url": "https://gitee.com/chubby-duner/clip-stack-releases/releases/download/v1.27.0/ClipStack_1.27.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOGVPQTBBRTBhdnpaL2s3N2s1ZW16NENHVU5TTTJCeEEzeUJ6akFpM1ZvS0JjaWFXWTJqOVRHY1dDbi96UjRXWHFsenZ4WDR3Mjd6YndRRzFvblA4NnpUSERWazhoT1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA5NzI1CWZpbGU6Q2xpcFN0YWNrXzEuMjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yOC4wCkEyd2QyYWhQQ252STNCckFzSjVJblNvUXJURW5CMUlKdmFWYUVITUI1eGxIVE1OM1IwQ01RTWV5L2llZVI4VFc3Z1I1K2dlNnBLOGhFN0lOdytiQUNRPT0K",
+      "url": "https://gitee.com/chubby-duner/clip-stack-releases/releases/download/v1.28.0/ClipStack_1.28.0_x64-setup.exe"
     }
   }
 }
