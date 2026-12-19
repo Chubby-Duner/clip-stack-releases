@@ -1,11 +1,11 @@
 {
-  "version": "1.28.1",
-  "pub_date": "2026-12-16T07:47:43Z",
-  "notes": "修复 修复 Windows 10 浅色主题下面板左右边框缺失\n修复 修复使用手册里拼音示例后多出一块空白\n修复 「移动到分组」分组多时只滚分组区，其他操作不再被挤走\n修复 侧栏片段列表去掉点了没反应的「查看全部」入口\n改进 侧栏的「新建片段」「新建分组」固定在底部，不再滚走",
+  "version": "1.28.2",
+  "pub_date": "2026-12-19T09:03:58Z",
+  "notes": "新增 侧栏改为历史 / 片段 / 分组模式轨道，切换主区一步到位\n新增 使用手册的键盘操作按场景分组，可筛选、可一键展开收起\n修复 修复紧凑档「浏览」菜单打开时面板左边缘被压暗一像素\n改进 紧凑档多个入口合并成一个「浏览」菜单，键盘可全程操作\n改进 页脚读数与快捷键提示随当前范围变化，各处口径一致\n改进 窄窗口下大图预览的顶栏与文字抽屉收得更紧，不再互相挤压",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOGVPQTBBRTBhdjRISEQ2UFJRMmwxZHh3cUlQaGgzR0FuTW5qT1EyNXRaY1E0cmlrZHRKTCsveEZQN040T3VLNGFUTkp3UEhSVjZBNUp1VFBNaGpSMG83L0RLdDNJbmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA1OTAyCWZpbGU6Q2xpcFN0YWNrXzEuMjguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yOC4xCjNocE13OEpETGpVM1lRNmtJUW1TeGhNZThNR0JlMjdhTytaUHY3WnAvZHE5b1BTS0lPbFpQRHA3Q1poU0drbjNsbHZMVHZZTE54MUJobU8rcXFESURRPT0K",
-      "url": "https://gitee.com/chubby-duner/clip-stack-releases/releases/download/v1.28.1/ClipStack_1.28.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOGVPQTBBRTBhdjQrODNKczhIN0tZNGFPUjhkSzZCZy9URjdIbERMa1JyR0MxNnV4bVczY3VmcmhTUVZVWGJxQWV0dE95bmdFYTRjQnMrZjEwNHp6K241ajhSZ2VFMVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY5OTYyCWZpbGU6Q2xpcFN0YWNrXzEuMjguMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yOC4yCkZnc094UFg5bDByZElKazhWTlltTHYxWFVZVGVCcWUvQlNMWlhSaER5cVpiWFRTUEJZVFhVSERqMlFoSy92SkY1WXh4QURxblVqdU9WUXNTUUsvSkFRPT0K",
+      "url": "https://gitee.com/chubby-duner/clip-stack-releases/releases/download/v1.28.2/ClipStack_1.28.2_x64-setup.exe"
     }
   }
 }
